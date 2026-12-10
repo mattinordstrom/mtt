@@ -1,6 +1,6 @@
 chardet==7.7.0
 pyperclip==1.11.0
-xmltodict==1.0.4
+xmltodict==1.0.6
 defusedxml==0.7.1
 dicttoxml==1.7.16
 tabulate==0.10.0
