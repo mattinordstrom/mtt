@@ -4,7 +4,6 @@ import (
 	"context"
 	"flag"
 	"fmt"
-	"math/rand"
 	"os"
 	"time"
 
@@ -23,10 +22,7 @@ func main() {
 	var id string
 
 	if *ulidFlag {
-		source := rand.NewSource(time.Now().UnixNano())
-		entropy := rand.New(source)
-
-		id = ulid.MustNew(ulid.Timestamp(time.Now()), entropy).String()
+		id = ulid.Make().String()
 	} else {
 		id = uuid.New().String()
 	}
